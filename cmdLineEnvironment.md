@@ -28,7 +28,11 @@ Aliases and Dotfiles <br>
 Usecase? I made an alias for something that I will actually use. <br>
 <img width="904" height="211" alt="image" src="https://github.com/user-attachments/assets/70da11e7-a675-455f-a278-d0995cb607be" />
 2. Get your top 10 most used commands and consider writing shorter aliases for them. <br>
-<img width="465" height="174" alt="image" src="https://github.com/user-attachments/assets/883f1df0-33e8-4251-beff-528e24d581cc" />
+<img width="465" height="174" alt="image" src="https://github.com/user-attachments/assets/883f1df0-33e8-4251-beff-528e24d581cc" /> <br>
+3. Create a folder for your dotfiles and set up version control. <br>
+<img width="676" height="332" alt="image" src="https://github.com/user-attachments/assets/732f31f8-9365-4b4c-8739-249ed38c53be" />
+4. Add a configuration for at least one program <br>
+
 
 
 
