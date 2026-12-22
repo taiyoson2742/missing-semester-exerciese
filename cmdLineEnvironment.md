@@ -30,9 +30,29 @@ Usecase? I made an alias for something that I will actually use. <br>
 2. Get your top 10 most used commands and consider writing shorter aliases for them. <br>
 <img width="465" height="174" alt="image" src="https://github.com/user-attachments/assets/883f1df0-33e8-4251-beff-528e24d581cc" /> <br>
 3. Create a folder for your dotfiles and set up version control. <br>
-<img width="676" height="332" alt="image" src="https://github.com/user-attachments/assets/732f31f8-9365-4b4c-8739-249ed38c53be" />
+<img width="676" height="332" alt="image" src="https://github.com/user-attachments/assets/732f31f8-9365-4b4c-8739-249ed38c53be" /> <br>
 4. Add a configuration for at least one program <br>
+I have added my bashrc file to the dotfile, which is saved on a github repo. <br>
+<img width="923" height="318" alt="image" src="https://github.com/user-attachments/assets/1bfdda1d-0b96-462f-bf6f-afd876d3ac15" /> <br>
+5. Set up a method to install your dotfiles quickly on a new machine <br>
+I wrote a script that replaces a bashrc file with mine shown above.
+<img width="1151" height="851" alt="image" src="https://github.com/user-attachments/assets/94289026-4a12-4b86-9765-2eadc0499e09" /> <br>
+This new VM has my bashrc file after cloning the repo and running the install script <br>
+<img width="1142" height="1050" alt="image" src="https://github.com/user-attachments/assets/a7c54054-0aa4-40d9-8f59-8c3cbc4610f4" /> <br>
+Exercises 6,7,8 completed as part of the above process. <br>
+Remote Machines <br>
+1. Go to ~/.ssh/ and check if you have a pair of SSH keys there. <br>
+<img width="654" height="577" alt="image" src="https://github.com/user-attachments/assets/50495a38-1537-4c04-987a-fd549834f87a" /> <br>
+2. Edit .ssh/config <br>
+<img width="394" height="182" alt="image" src="https://github.com/user-attachments/assets/a851288a-3414-42b6-bbc3-08d02693690c" /> <br>
+3.Use ssh-copy-id vm to copy your ssh key to the server.<br>
 
+4.Start a webserver in your VM by executing python -m http.server 8888. Access the VM webserver by navigating to http://localhost:9999 in your machine. <br>
+
+
+
+
+ 
 
 
 
