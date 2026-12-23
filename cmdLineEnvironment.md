@@ -42,12 +42,22 @@ This new VM has my bashrc file after cloning the repo and running the install sc
 Exercises 6,7,8 completed as part of the above process. <br>
 Remote Machines <br>
 1. Go to ~/.ssh/ and check if you have a pair of SSH keys there. <br>
-<img width="654" height="577" alt="image" src="https://github.com/user-attachments/assets/50495a38-1537-4c04-987a-fd549834f87a" /> <br>
+<img width="715" height="482" alt="image" src="https://github.com/user-attachments/assets/fb40b78c-5555-432c-9733-66acbb8aea6d" /> <img width="794" height="249" alt="image" src="https://github.com/user-attachments/assets/43d96292-6693-4096-836b-b78225b49f23" /> <br>
 2. Edit .ssh/config <br>
-<img width="394" height="182" alt="image" src="https://github.com/user-attachments/assets/a851288a-3414-42b6-bbc3-08d02693690c" /> <br>
+ <img width="484" height="177" alt="image" src="https://github.com/user-attachments/assets/5b405426-0ebb-4259-a284-3621daa7bd73" /> <br>
 3.Use ssh-copy-id vm to copy your ssh key to the server.<br>
-
+<img width="800" height="342" alt="image" src="https://github.com/user-attachments/assets/c52b64a4-e616-450b-8b0d-51095322704e" /> <br>
 4.Start a webserver in your VM by executing python -m http.server 8888. Access the VM webserver by navigating to http://localhost:9999 in your machine. <br>
+<img width="495" height="74" alt="image" src="https://github.com/user-attachments/assets/db936b82-8250-43ad-b399-e7568d11ec46" />
+<img width="1282" height="776" alt="image" src="https://github.com/user-attachments/assets/4018446b-999f-4ff7-857e-659b901476f6" /> <br>
+5. disable password authentication by editing the value of PasswordAuthentication. Disable root login by editing the value of PermitRootLogin. Restart the ssh service with sudo service sshd restart. Try sshing in again. <br>
+<img width="567" height="60" alt="image" src="https://github.com/user-attachments/assets/45e522a7-f7ef-455b-9d55-a48ff94c3ff7" /> <br>
+6. Install mosh in the VM and establish a connection. Then disconnect the network adapter of the server/VM <br>
+<img width="1001" height="675" alt="image" src="https://github.com/user-attachments/assets/88cf3ec7-0085-41fb-8e80-5e9061eccd45" /> <br>
+<img width="806" height="636" alt="image" src="https://github.com/user-attachments/assets/b52c5fdf-bcf9-4d68-9aab-91b68d506047" /> <br>
+Mosh after disconnecting and then after reconnecting. It was able to recover fine. 
+7. Look into what the -N and -f flags do in ssh and figure out a command to achieve background port forwarding. <br>
+The command is ssh -Nf vm. <br>
 
 
 
