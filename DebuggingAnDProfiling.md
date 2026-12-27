@@ -65,10 +65,12 @@ The counters represent total time spent, time spent executing user code, and tim
 2. Try generating a flame graph using the flamegraph scripts. <br>
 <img width="1201" height="135" alt="image" src="https://github.com/user-attachments/assets/0f7387c2-31f9-4e15-bf38-134a7b6cc772" /> <br>
 3. Use hyperfine to benchmark two different implementations of the same task <br>
-
+<img width="1147" height="293" alt="image" src="https://github.com/user-attachments/assets/c6021b95-438e-4b32-ba47-bb6850c190d5" />
 4.Use htop to monitor your system while running a resource-intensive program. Try using taskset to limit which CPUs a process can use: taskset --cpu-list 0,2 stress -c 3. Why doesn’t stress use three CPUs? <br>
-
+<img width="1336" height="668" alt="image" src="https://github.com/user-attachments/assets/2fbfe011-b82b-42f9-bc28-6b43c6311e7a" /> <br>
+Stress doesn't use 3 CPUs as taskset --cpu-list 0,2 stress -c 3 only gives the process CPU 0 and CPU 2.
 5. On a separate terminal run ss -tlnp | grep 4444 to find the process. Terminate it with kill <PID>.<br>
+<img width="1547" height="99" alt="image" src="https://github.com/user-attachments/assets/caa468cf-bc8e-4d66-b053-1474732924d4" /> <br>
 
 
 
