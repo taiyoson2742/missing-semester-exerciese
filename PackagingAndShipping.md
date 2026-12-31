@@ -11,6 +11,12 @@ Dependency tree after creating lockfile <br>
 3. Install Docker and use it to build the Missing Semester class website locally using docker compose <br>
 <img width="1703" height="1042" alt="image" src="https://github.com/user-attachments/assets/6b4f49ea-7e9f-4406-8ef9-c72851468e7c" /> <br>
 4. Write a Dockerfile for a simple Python application. Then write a docker-compose.yml that runs your application alongside a Redis cache. <br>
+<img width="1868" height="549" alt="image" src="https://github.com/user-attachments/assets/a19c139f-12b2-4e95-a2a1-191a769e840a" /> <br>
+<img width="1235" height="73" alt="image" src="https://github.com/user-attachments/assets/45155770-29dd-418e-bbda-c2ae6025397d" /> <br>
+The app used in question can be viewed here: https://github.com/taiyoson2742/pythonTimer <br>
+5. Publish a Python package to TestPyPI. Then build a Docker image with said package and push it to ghcr.io. <br>
+
+
 
 
 
