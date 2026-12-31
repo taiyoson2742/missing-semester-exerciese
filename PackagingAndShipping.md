@@ -15,6 +15,16 @@ Dependency tree after creating lockfile <br>
 <img width="1235" height="73" alt="image" src="https://github.com/user-attachments/assets/45155770-29dd-418e-bbda-c2ae6025397d" /> <br>
 The app used in question can be viewed here: https://github.com/taiyoson2742/pythonTimer <br>
 5. Publish a Python package to TestPyPI. Then build a Docker image with said package and push it to ghcr.io. <br>
+If cowsay is considered a real and serious program, then I think mine is serious enough. https://pypi.org/project/interjection/ <br>
+docker image being pushed to github actions <img width="1146" height="406" alt="image" src="https://github.com/user-attachments/assets/7ca3e98c-8c9c-4df2-bbca-eb4b9e8a5934" /> <br>
+<img width="1150" height="326" alt="image" src="https://github.com/user-attachments/assets/3c25dde6-f15d-4957-96b6-c8900ab825a7" /> <br>
+6. Make a website using GitHub Pages <br>
+https://taiyoson2742.github.io/ <br> I do not feel like paying for another domain
+
+
+
+
+
 
 
 
