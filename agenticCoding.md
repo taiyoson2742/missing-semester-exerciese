@@ -18,6 +18,17 @@ Codex Agent: <br>
 <img width="814" height="385" alt="image" src="https://github.com/user-attachments/assets/10610f5b-b84e-4ab0-84fa-234a28db08fb" /> <br>
 Skill <br>
 <img width="1880" height="970" alt="image" src="https://github.com/user-attachments/assets/33cbbd32-df14-4508-9288-15a1cb80cb4f" /> <br>
+Subagent <br>
+<img width="819" height="350" alt="image" src="https://github.com/user-attachments/assets/280c98f5-bae0-4e2a-bd3d-4f2d8c797484" /> <br>
+Skills can be used if I have already figured out a workflow for a project, and I need to repeat this workflow multiple times without having to provide a large prompt every time. Subagents are for when you require tasks to be done simultaneously. Agents are the configuration file for the subagents. <br>
+5. Use a coding agent to accomplish the same goal as in the Markdown bullet points regex exercise from the Code Quality lecture. Does it complete the tasks via direct file edits? What are the downsides and limitations of an agent editing the file directly to complete such a task? <br>
+<br> The edited version of the lecture notes can be found here: https://github.com/taiyoson2742/missing-semester-exerciese/blob/main/EDITEDcode-quality.md <br>
+Although the agent completed the task, direct file editing has downsides such as the risk of rewriting a whole file, altering metadata or formatting, or touching files beyond the requested one. <br>
+I prompted the agent with this message: "Replace all markdown bullet markers on this page with * bullet markers. Note that just replacing all the “-“ characters in the file would be incorrect, as there are many uses of that character that are not bullet markers. Without using direct file edits. Analyze the requested change only. Do not write, modify, create, delete, or apply changes to any files; do not run commands that alter the workspace." <br>
+6. Get yolo mode running on your machine. <br>
+<img width="800" height="636" alt="image" src="https://github.com/user-attachments/assets/4b40c7a0-d7a8-46aa-8675-9a25b2a95ace" /> <br>
+
+
 
 
 
