@@ -14,6 +14,13 @@ I made this GNOME extension a while back. I am asking an agent to debug it and o
 This is the strangest and most pointless exercise I have ever done... <br>
 https://github.com/taiyoson2742/slopPaint/ <br>
 4. For your coding agent of choice, create and test an AGENTS.md, a skill, and a subagent. Think about when you’d want to use one of these versus another. <br>
+Codex Agent: <br>
+<img width="814" height="385" alt="image" src="https://github.com/user-attachments/assets/10610f5b-b84e-4ab0-84fa-234a28db08fb" /> <br>
+Skill <br>
+<img width="1880" height="970" alt="image" src="https://github.com/user-attachments/assets/33cbbd32-df14-4508-9288-15a1cb80cb4f" /> <br>
+
+
+
 
 
 
